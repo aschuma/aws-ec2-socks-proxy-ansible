@@ -3,7 +3,7 @@ name = "aws-ec2-socks-proxy-ansible"
 version = "0.1.0"
 requires-python = ">=3.11"
 dependencies = [
-    "ansible-core>=2.15",
+    "ansible-core>=2.19.11rc1",
     "boto3",
     "botocore",
 ]
